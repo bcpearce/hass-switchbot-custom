@@ -48,7 +48,6 @@
   "loggers": [
     "switchbot"
   ],
-  "quality_scale": "gold",
   "requirements": [
     "PySwitchbot==1.1.0"
   ]
