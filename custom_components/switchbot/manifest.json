@@ -35,6 +35,9 @@
     "@dsypniewski",
     "@zerzhang"
   ],
+  "version": [
+    "0.1.0"
+  ],
   "config_flow": true,
   "dependencies": [
     "bluetooth_adapters"
@@ -47,7 +50,6 @@
   ],
   "quality_scale": "gold",
   "requirements": [
-    "PySwitchbot==1.0.0"
-  ],
-  "version": "0.1.0"
+    "PySwitchbot==1.1.0"
+  ]
 }
